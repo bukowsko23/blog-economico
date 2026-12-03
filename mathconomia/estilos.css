@@ -1,0 +1,156 @@
+/* Estilo retro "página de profesor" de los 90 · Mathconomía */
+
+:root {
+  --gris: #c0c0c0;
+  --gris-claro: #dfdfdf;
+  --gris-oscuro: #808080;
+  --marino: #000080;
+  --verde: #2bc4a8;
+  --ambar: #ffc94a;
+  --rojo: #cc0000;
+  --papel: #ffffff;
+  --texto: #000000;
+  --enlace: #0000ee;
+  --visitado: #551a8b;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  padding: 16px;
+  color: var(--texto);
+  font: 17px/1.45 "Times New Roman", Times, serif;
+  /* papel tapiz de integrales */
+  background: var(--gris) url("img/fondo.svg");
+}
+
+a { color: var(--enlace); }
+a:visited { color: var(--visitado); }
+a:hover { color: var(--rojo); }
+
+.caja {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--papel);
+  padding: 16px 24px 20px;
+  border: 3px outset var(--gris-claro);
+  box-shadow: 4px 4px 0 var(--gris-oscuro);
+}
+@media (max-width: 600px) {
+  body { padding: 8px; }
+  .caja { padding: 12px 16px; }
+}
+
+.centro { text-align: center; }
+h1 { text-align: center; color: var(--marino); font-size: clamp(26px, 5vw, 34px); margin: 4px 0; }
+h2 { color: var(--texto); font-size: 25px; margin: 28px 0 10px; }
+h3 { color: var(--marino); font-size: 19px; margin: 18px 0 4px; }
+.lema { font-style: italic; margin-top: 0; }
+
+/* Letrero que corre */
+.letrero {
+  background: #ffff99;
+  border: 1px solid #999;
+  overflow: hidden;
+  white-space: nowrap;
+  font: bold 14px Arial, Helvetica, sans-serif;
+  color: var(--rojo);
+  padding: 4px 0;
+}
+.letrero-texto {
+  display: inline-block;
+  padding-left: 100%;
+  animation: correr 28s linear infinite;
+}
+.letrero:hover .letrero-texto { animation-play-state: paused; }
+@keyframes correr { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .letrero-texto { animation: none; padding-left: 8px; white-space: normal; }
+  .nuevo { animation: none !important; }
+}
+
+hr.arcoiris {
+  border: 0;
+  height: 4px;
+  margin: 14px 0;
+  background: linear-gradient(90deg, var(--marino), var(--verde), var(--ambar));
+}
+
+.menu { font-size: 16px; }
+
+/* Tablas con bordes biselados */
+table.ficha, table.tabla {
+  width: 100%;
+  border: 2px outset #ccc;
+  border-collapse: separate;
+  border-spacing: 2px;
+}
+table.ficha th, table.ficha td, table.tabla th, table.tabla td {
+  border: 1px inset #ccc;
+  padding: 5px 7px;
+  vertical-align: top;
+  text-align: left;
+}
+table.ficha th { background: var(--gris-claro); width: 150px; white-space: nowrap; }
+table.tabla th { background: var(--marino); color: #fff; }
+table.tabla tr.fase td { background: var(--ambar); font-weight: bold; text-align: center; }
+table.tabla tr.actual td { background: #ffffcc; }
+table.tabla tr.pasado td { color: #555; }
+.tabla-envoltura { overflow-x: auto; }
+.chico { font-size: 14px; }
+.gris { color: #666; font-style: italic; }
+@media (max-width: 600px) {
+  table.ficha th { width: auto; white-space: normal; }
+  .ocultar-movil { display: none; }
+}
+
+.nuevo {
+  color: var(--rojo);
+  font: bold 11px Arial, Helvetica, sans-serif;
+  animation: parpadeo 1s steps(1) infinite;
+}
+@keyframes parpadeo { 50% { visibility: hidden; } }
+
+.cuadro-aviso {
+  margin: 18px auto 0;
+  max-width: 520px;
+  text-align: center;
+  border: 3px double var(--marino);
+  background: #eef;
+  padding: 10px;
+}
+.cuadro-aviso .num { font: bold 30px "Courier New", monospace; color: var(--marino); display: block; }
+
+.material-lista { margin: 0; padding-left: 18px; }
+
+.pie { text-align: center; }
+.pie p { margin: 6px 0; }
+.contador {
+  display: inline-block;
+  font: 15px "Courier New", monospace;
+  background: #000;
+  color: #0f0;
+  padding: 2px 8px;
+  letter-spacing: 3px;
+  border: 2px inset #666;
+}
+
+/* Botoncitos 88x31 de la época */
+.botones88 { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px !important; }
+.b88 {
+  display: inline-grid;
+  place-items: center;
+  width: 88px;
+  height: 31px;
+  font: bold 9px Verdana, sans-serif;
+  border: 2px outset #ddd;
+  text-align: center;
+  line-height: 1.1;
+}
+.b88-a { background: var(--marino); color: var(--ambar); }
+.b88-b { background: #000; color: var(--verde); }
+.b88-c { background: var(--gris-claro); color: #000; }
+
+.optativo { font: bold 10px Arial, Helvetica, sans-serif; background: var(--gris-claro); border: 1px outset #ddd; padding: 1px 5px; color: #333; }

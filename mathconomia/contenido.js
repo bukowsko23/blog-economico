@@ -1,0 +1,130 @@
+/*
+  CONTENIDO DEL SITIO
+  ====================
+  Este es el único archivo que necesitas editar para cambiar el nombre,
+  el enlace de Discord o subir material nuevo.
+
+  Para agregar material a un módulo:
+    1. En Google Drive, comparte la carpeta o el archivo como "Cualquier persona con el enlace" y copia el enlace.
+    2. Agrega una línea en la lista "material" de ese módulo, por ejemplo:
+         { titulo: "Carpeta del Módulo 1", url: "https://drive.google.com/drive/folders/...", tipo: "enlace" },
+       Tipos disponibles: "pdf", "video", "ejercicios", "enlace"
+       Agrega  nuevo: true  para que salga la etiqueta parpadeante NEW!
+    3. Guarda los cambios (commit). La página se actualiza sola en uno o dos minutos.
+*/
+
+const SITIO = {
+  nombre: "Mathconomía",
+  nombreCorto: "MathEco",
+  lema: "Curso de verano gratuito de Matemáticas para Economía · MathEco · Bolivia",
+  actualizado: "3 de diciembre de 2026",          // cámbialo cuando subas algo nuevo
+  discord: "https://discord.gg/TU-INVITACION",   // reemplazar con la invitación real
+  inicio: "2026-12-18",
+  fin: "2027-02-05",
+  // Frases del letrero que corre arriba. Agrega o quita las que quieras.
+  novedades: [
+    "¡¡NUEVO!! El curso es 100 % gratuito",
+    "Empezamos el viernes 18 de diciembre con el diagnóstico y la primera sesión por Zoom",
+    "Únete al Discord para recibir los avisos de material nuevo",
+    "Sala de estudio en Discord abierta todos los días, de lunes a viernes",
+    "Banco de ejercicios nuevo cada viernes",
+  ],
+};
+
+const FASES = [
+  {
+    id: "nivelacion",
+    nombre: "Fase 1 · Nivelación",
+    fechas: "18 – 31 de diciembre",
+    descripcion: "Repaso de fundamentos, sin actividad el 25 de diciembre. El M1 incluye capacitación en vivo por Zoom. Si apruebas el diagnóstico puedes empezar directamente en el Módulo 3.",
+  },
+  {
+    id: "intensiva",
+    nombre: "Fase 2 · Núcleo",
+    fechas: "4 de enero – 5 de febrero",
+    descripcion: "Un módulo por semana, de cálculo diferencial a cálculo integral. La última semana (M8, análisis dinámico) es optativa. Sin actividad el viernes 22 de enero (feriado).",
+  },
+];
+
+const MODULOS = [
+  {
+    id: "diagnostico", fase: "nivelacion", codigo: "D", titulo: "Diagnóstico y bienvenida",
+    fechas: "vie 18 dic", desde: "2026-12-18", hasta: "2026-12-18", horas: 1,
+    contenidos: "Evaluación de entrada en línea, bienvenida en Discord y primera sesión por Zoom.",
+    aplicacion: "Identificar tu punto de partida.",
+    chiang: "—", caf: "Crear tu cuenta y matricularte en Mat. I",
+    material: [],
+  },
+  {
+    id: "m1", fase: "nivelacion", codigo: "M1", titulo: "Fundamentos",
+    fechas: "18 – 24 dic", desde: "2026-12-18", hasta: "2026-12-24", horas: 7,
+    contenidos: "Capacitación en vivo por Zoom, 1 h diaria (18, 21, 22, 23 y 24 de diciembre). Aritmética, fracciones, porcentajes, potencias y exponentes, radicales, álgebra, factorización, ecuaciones, inecuaciones y sistemas.",
+    aplicacion: "Interés simple y compuesto, tasas de crecimiento, punto de equilibrio.",
+    chiang: "Cap. 1–2", caf: "Prerrequisito (no forma parte de CAF)",
+    material: [],
+  },
+  {
+    id: "m2", fase: "nivelacion", codigo: "M2", titulo: "Funciones y geometría analítica",
+    fechas: "28 – 31 dic", desde: "2026-12-28", hasta: "2026-12-31", horas: 7,
+    contenidos: "Recta y pendiente, parábola, funciones lineales, cuadráticas, exponenciales y logarítmicas, inversa y composición.",
+    aplicacion: "Oferta y demanda, equilibrio de mercado, funciones de costo e ingreso.",
+    chiang: "Cap. 2–3 y 10", caf: "Mat. I · Unidad 1",
+    material: [],
+  },
+  {
+    id: "m3", fase: "intensiva", codigo: "M3", titulo: "Cálculo diferencial de una variable",
+    fechas: "4 – 8 ene", desde: "2027-01-04", hasta: "2027-01-08", horas: 9,
+    contenidos: "Límites y continuidad, derivada, reglas de derivación, regla de la cadena, derivadas de orden superior, máximos y mínimos, concavidad.",
+    aplicacion: "Costo e ingreso marginal, elasticidad, maximización del beneficio.",
+    chiang: "Cap. 6, 7 y 9", caf: "Mat. I · Unidades 2 y 3",
+    material: [],
+  },
+  {
+    id: "m4", fase: "intensiva", codigo: "M4", titulo: "Álgebra matricial",
+    fechas: "11 – 15 ene", desde: "2027-01-11", hasta: "2027-01-15", horas: 7,
+    contenidos: "Vectores, matrices, determinantes, matriz inversa, regla de Cramer, rango.",
+    aplicacion: "Modelo insumo-producto de Leontief, equilibrio de varios mercados.",
+    chiang: "Cap. 4–5", caf: "Mat. III · Unidad 1 e inicio de la 2 (opcional)",
+    material: [],
+  },
+  {
+    id: "m5", fase: "intensiva", codigo: "M5", titulo: "Cálculo de varias variables",
+    fechas: "18 – 21 ene", desde: "2027-01-18", hasta: "2027-01-21", horas: 9,
+    contenidos: "Derivadas parciales, diferencial total, función implícita, funciones homogéneas, optimización libre y con restricciones (Lagrange), hessiana.",
+    aplicacion: "Funciones Cobb-Douglas, elección del consumidor, minimización de costos.",
+    chiang: "Cap. 7–8, 11–12", caf: "Mat. II · Unidades 1 a 3",
+    material: [],
+  },
+  {
+    id: "m6", fase: "intensiva", codigo: "M6", titulo: "Programación lineal",
+    fechas: "25 – 27 ene", desde: "2027-01-25", hasta: "2027-01-27", horas: 5,
+    contenidos: "Planteamiento, método gráfico, método símplex, dualidad, uso de Solver de Excel.",
+    aplicacion: "Mezcla de producción, problema de la dieta, transporte.",
+    chiang: "Material propio", caf: "Mat. II · Unidad 4",
+    material: [],
+  },
+  {
+    id: "m7", fase: "intensiva", codigo: "M7", titulo: "Cálculo integral",
+    fechas: "28 ene – 1 feb", desde: "2027-01-28", hasta: "2027-02-01", horas: 5,
+    contenidos: "Integral indefinida y definida, sustitución, integración por partes, áreas.",
+    aplicacion: "Excedente del consumidor y del productor, valor presente en tiempo continuo.",
+    chiang: "Cap. 14", caf: "Mat. I · Unidad 4",
+    material: [],
+  },
+  {
+    id: "m8", fase: "intensiva", codigo: "M8", titulo: "Análisis dinámico", optativo: true,
+    fechas: "2 – 4 feb", desde: "2027-02-02", hasta: "2027-02-04", horas: 4,
+    contenidos: "Ecuaciones diferenciales y en diferencias de primer orden, estabilidad.",
+    aplicacion: "Modelo de Solow, modelo de la telaraña, ajuste de precios.",
+    chiang: "Cap. 15 y 17", caf: "Mat. III · Unidades 2 a 4 (opcional)",
+    material: [],
+  },
+  {
+    id: "cierre", fase: "intensiva", codigo: "C", titulo: "Cierre",
+    fechas: "vie 5 feb", desde: "2027-02-05", hasta: "2027-02-05", horas: 2,
+    contenidos: "Examen final en línea y entrega opcional del mini-proyecto.",
+    aplicacion: "Medir tu avance desde el diagnóstico.",
+    chiang: "—", caf: "Repaso para las evaluaciones de Mat. I y II",
+    material: [],
+  },
+];
