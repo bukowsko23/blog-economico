@@ -9,15 +9,25 @@
     2. Agrega una línea en la lista "material" de ese módulo, por ejemplo:
          { titulo: "Cuadernillo M1", url: "material/m1/cuadernillo.pdf", tipo: "pdf" },
        Tipos disponibles: "pdf", "video", "ejercicios", "enlace"
+       Agrega  nuevo: true  para que salga la etiqueta parpadeante NEW!
     3. Guarda los cambios (commit). La página se actualiza sola en uno o dos minutos.
 */
 
 const SITIO = {
   nombre: "Mathconomía",
-  lema: "Matemáticas para Economía · Curso de verano gratuito",
+  nombreCorto: "MathEco",
+  lema: "Curso de verano gratuito de Matemáticas para Economía · MathEco · Bolivia",
+  actualizado: "3 de diciembre de 2026",          // cámbialo cuando subas algo nuevo
   discord: "https://discord.gg/TU-INVITACION",   // reemplazar con la invitación real
   inicio: "2026-12-21",
   fin: "2027-02-06",
+  // Frases del letrero que corre arriba. Agrega o quita las que quieras.
+  novedades: [
+    "¡¡NUEVO!! El curso es 100 % gratuito y a tu ritmo",
+    "Empezamos el 21 de diciembre con el diagnóstico",
+    "Únete al Discord para recibir los avisos de material nuevo",
+    "Crea tu cuenta en CAF y matricúlate en Matemáticas I",
+  ],
 };
 
 const FASES = [
