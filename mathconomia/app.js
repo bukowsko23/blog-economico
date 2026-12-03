@@ -31,13 +31,14 @@
         <td><b>${esc(m.codigo)}. ${esc(m.titulo)}</b>${estado(m) === "actual" ? ' <span class="nuevo">¡AHORA!</span>' : ""}<br><span class="chico">${esc(m.contenidos)}</span></td>
         <td class="chico ocultar-movil">${esc(m.aplicacion)}</td>
         <td class="chico ocultar-movil">${esc(m.chiang)}</td>
+        <td class="chico">${m.caf ? esc(m.caf) : "—"}</td>
         <td>${m.horas}&nbsp;h</td>
       </tr>`).join("");
     return `
       <h3>${esc(f.nombre)} <small>(${esc(f.fechas)})</small></h3>
       <p class="chico">${esc(f.descripcion)}</p>
       <div class="tabla-envoltura"><table class="tabla">
-        <tr><th>Fechas</th><th>Módulo y contenidos</th><th class="ocultar-movil">Aplicación económica</th><th class="ocultar-movil">Chiang</th><th>Horas</th></tr>
+        <tr><th>Fechas</th><th>Módulo y contenidos</th><th class="ocultar-movil">Aplicación económica</th><th class="ocultar-movil">Chiang</th><th>CAF</th><th>Horas</th></tr>
         ${filas}
       </table></div>`;
   }).join("");

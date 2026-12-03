@@ -52,7 +52,7 @@ const MODULOS = [
     fechas: "vie 18 dic", desde: "2026-12-18", hasta: "2026-12-18", horas: 1,
     contenidos: "Evaluación de entrada en línea, bienvenida y primera sesión por Zoom.",
     aplicacion: "Identificar tu punto de partida.",
-    chiang: "—", caf: "",
+    chiang: "—", caf: "Crear tu cuenta en CAF",
     material: [],
   },
   {
@@ -68,7 +68,7 @@ const MODULOS = [
     fechas: "28 – 31 dic", desde: "2026-12-28", hasta: "2026-12-31", horas: 7,
     contenidos: "Recta y pendiente, parábola, funciones lineales, cuadráticas, exponenciales y logarítmicas, inversa y composición.",
     aplicacion: "Oferta y demanda, equilibrio de mercado, funciones de costo e ingreso.",
-    chiang: "Cap. 2–3 y 10", caf: "",
+    chiang: "Cap. 2–3 y 10", caf: "Matemáticas I",
     material: [],
   },
   {
@@ -76,7 +76,7 @@ const MODULOS = [
     fechas: "4 – 8 ene", desde: "2027-01-04", hasta: "2027-01-08", horas: 9,
     contenidos: "Límites y continuidad, derivada, reglas de derivación, regla de la cadena, derivadas de orden superior, máximos y mínimos, concavidad.",
     aplicacion: "Costo e ingreso marginal, elasticidad, maximización del beneficio.",
-    chiang: "Cap. 6, 7 y 9", caf: "",
+    chiang: "Cap. 6, 7 y 9", caf: "Matemáticas I",
     material: [],
   },
   {
@@ -84,7 +84,7 @@ const MODULOS = [
     fechas: "11 – 15 ene", desde: "2027-01-11", hasta: "2027-01-15", horas: 7,
     contenidos: "Vectores, matrices, determinantes, matriz inversa, regla de Cramer, rango.",
     aplicacion: "Modelo insumo-producto de Leontief, equilibrio de varios mercados.",
-    chiang: "Cap. 4–5", caf: "",
+    chiang: "Cap. 4–5", caf: "Matemáticas III",
     material: [],
   },
   {
@@ -92,7 +92,7 @@ const MODULOS = [
     fechas: "18 – 21 ene", desde: "2027-01-18", hasta: "2027-01-21", horas: 9,
     contenidos: "Derivadas parciales, diferencial total, función implícita, funciones homogéneas, optimización libre y con restricciones (Lagrange), hessiana.",
     aplicacion: "Funciones Cobb-Douglas, elección del consumidor, minimización de costos.",
-    chiang: "Cap. 7–8, 11–12", caf: "",
+    chiang: "Cap. 7–8, 11–12", caf: "Matemáticas II",
     material: [],
   },
   {
@@ -100,7 +100,7 @@ const MODULOS = [
     fechas: "25 – 27 ene", desde: "2027-01-25", hasta: "2027-01-27", horas: 5,
     contenidos: "Planteamiento, método gráfico, método símplex, dualidad, uso de Solver de Excel.",
     aplicacion: "Mezcla de producción, problema de la dieta, transporte.",
-    chiang: "Material propio", caf: "",
+    chiang: "Material propio", caf: "Matemáticas II",
     material: [],
   },
   {
@@ -108,7 +108,7 @@ const MODULOS = [
     fechas: "28 ene – 1 feb", desde: "2027-01-28", hasta: "2027-02-01", horas: 5,
     contenidos: "Integral indefinida y definida, sustitución, integración por partes, áreas.",
     aplicacion: "Excedente del consumidor y del productor, valor presente en tiempo continuo.",
-    chiang: "Cap. 14", caf: "",
+    chiang: "Cap. 14", caf: "Matemáticas I",
     material: [],
   },
   {
@@ -116,7 +116,7 @@ const MODULOS = [
     fechas: "2 – 4 feb", desde: "2027-02-02", hasta: "2027-02-04", horas: 4,
     contenidos: "Ecuaciones diferenciales y en diferencias de primer orden, estabilidad.",
     aplicacion: "Modelo de Solow, modelo de la telaraña, ajuste de precios.",
-    chiang: "Cap. 15 y 17", caf: "",
+    chiang: "Cap. 15 y 17", caf: "Matemáticas III",
     material: [],
   },
   {
