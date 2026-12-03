@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathconomía · Matemáticas para Economía</title>
+  <meta name="description" content="Curso de verano gratuito y a tu ritmo de matemáticas para economía, para universitarios y egresados de toda Bolivia. Prepárate para los certificados de matemáticas de CAF.">
+  <meta property="og:title" content="Mathconomía · Matemáticas para Economía">
+  <meta property="og:description" content="Curso de verano gratuito y a tu ritmo, del 21 de diciembre al 6 de febrero. Material por módulo, comunidad en Discord y ruta a los certificados de CAF.">
+  <meta property="og:image" content="img/compartir.png">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra-interior">
+      <a class="marca" href="#inicio">
+        <img src="img/icono.svg" alt="" width="36" height="36">
+        <span class="palabra"><span class="p1">Math</span><span class="p2">conomía</span></span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#cronograma">Cronograma</a>
+        <a href="#material">Material</a>
+        <a href="#certificacion">Certificación</a>
+        <a href="../">Blog</a>
+      </nav>
+      <a class="boton boton-discord boton-chico" data-discord href="#" target="_blank" rel="noopener">Discord</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="portada">
+      <div class="contenedor portada-interior">
+        <div>
+          <p class="etiquetas"><span>Gratis</span><span>A tu ritmo</span><span>Todo Bolivia</span></p>
+          <h1>Matemáticas para Economía</h1>
+          <p class="lema">Un curso de verano para universitarios y egresados que quieren reforzar el álgebra, el cálculo y la optimización que usa la economía, y salir con los certificados de matemáticas de CAF.</p>
+          <p class="fechas-portada"><strong>21 de diciembre de 2026 – 6 de febrero de 2027</strong> · 8 módulos · ~56 horas de estudio</p>
+          <div class="acciones">
+            <a class="boton boton-discord" data-discord href="#" target="_blank" rel="noopener">Únete al Discord</a>
+            <a class="boton boton-secundario" href="#material">Ver el material</a>
+          </div>
+        </div>
+        <aside class="tarjeta-semana" id="esta-semana" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="seccion">
+      <div class="contenedor">
+        <h2>Cómo funciona</h2>
+        <p class="intro">No hay clases en vivo ni horarios fijos. Cada semana publicamos el material del módulo y tú estudias cuando puedas. Las dudas se resuelven en comunidad.</p>
+        <ol class="pasos">
+          <li>
+            <span class="paso-num">1</span>
+            <h3>Únete al Discord</h3>
+            <p>Es el canal oficial: anuncios, avisos de material nuevo y un canal de dudas por módulo.</p>
+          </li>
+          <li>
+            <span class="paso-num">2</span>
+            <h3>Haz el diagnóstico</h3>
+            <p>El 21 de diciembre. Si te va bien, puedes saltar la nivelación y empezar en el Módulo 3.</p>
+          </li>
+          <li>
+            <span class="paso-num">3</span>
+            <h3>Estudia un módulo por semana</h3>
+            <p>Descarga el material de esta página, sigue el capítulo de Chiang y resuelve los ejercicios.</p>
+          </li>
+          <li>
+            <span class="paso-num">4</span>
+            <h3>Certifícate con CAF</h3>
+            <p>En paralelo avanzas los cursos gratuitos Matemáticas I, II y III de CAF y obtienes sus certificados.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="cronograma" class="seccion seccion-alterna">
+      <div class="contenedor">
+        <h2>Cronograma</h2>
+        <div id="cronograma-fases"></div>
+      </div>
+    </section>
+
+    <section id="material" class="seccion">
+      <div class="contenedor">
+        <h2>Material por módulo</h2>
+        <p class="intro">El material de cada módulo se publica al inicio de su semana. Te avisaremos en Discord.</p>
+        <div class="rejilla-modulos" id="lista-material"></div>
+      </div>
+    </section>
+
+    <section id="certificacion" class="seccion seccion-alterna">
+      <div class="contenedor dos-columnas">
+        <div>
+          <h2>Certificación CAF</h2>
+          <p>CAF, banco de desarrollo de América Latina y el Caribe, ofrece cursos en línea de matemáticas para economía. <strong>Matemáticas I, II y III son gratuitos y su certificado también.</strong> Este curso está organizado para que los completes durante el verano.</p>
+          <ol class="lista-caf">
+            <li>Crea tu cuenta en la plataforma de capacitaciones de CAF y matricúlate en Matemáticas I.</li>
+            <li>Durante la nivelación (M1 y M2) avanza Matemáticas I.</li>
+            <li>Desde el Módulo 3 cursa Matemáticas II y III; en cada módulo te indicamos qué parte de CAF corresponde.</li>
+            <li>En la semana de cierre repasamos juntos para rendir las evaluaciones de CAF.</li>
+          </ol>
+          <p class="nota">La matrícula depende de la edición vigente en la plataforma de CAF.</p>
+          <a class="boton boton-secundario" href="https://www.caf.com/es/capacitaciones/mooc-economia/" target="_blank" rel="noopener">Ir a los cursos de CAF</a>
+        </div>
+        <div>
+          <h2>Recursos de apoyo</h2>
+          <ul class="recursos">
+            <li><strong>Texto base:</strong> Chiang y Wainwright, <em>Métodos fundamentales de economía matemática</em> (4.ª ed.).</li>
+            <li><strong>Ejercicios adicionales:</strong> Sydsæter y Hammond, <em>Matemáticas para el análisis económico</em>.</li>
+            <li><a href="https://es.khanacademy.org/math" target="_blank" rel="noopener">Khan Academy</a> para repasar fundamentos.</li>
+            <li><a href="https://www.geogebra.org/" target="_blank" rel="noopener">GeoGebra</a> y <a href="https://www.desmos.com/calculator?lang=es" target="_blank" rel="noopener">Desmos</a> para graficar funciones.</li>
+            <li>Excel (Solver) para programación lineal.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <p><span data-nombre>Mathconomía</span> · Curso de verano gratuito de Matemáticas para Economía · Bolivia</p>
+      <a data-discord href="#" target="_blank" rel="noopener">Comunidad en Discord</a>
+    </div>
+  </footer>
+
+  <script src="contenido.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
