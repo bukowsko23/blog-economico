@@ -152,3 +152,5 @@ table.tabla tr.pasado td { color: #555; }
 .b88-a { background: var(--marino); color: var(--ambar); }
 .b88-b { background: #000; color: var(--verde); }
 .b88-c { background: var(--gris-claro); color: #000; }
+
+.optativo { font: bold 10px Arial, Helvetica, sans-serif; background: var(--gris-claro); border: 1px outset #ddd; padding: 1px 5px; color: #333; }

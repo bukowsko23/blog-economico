@@ -28,7 +28,7 @@
     const filas = MODULOS.filter((m) => m.fase === f.id).map((m) => `
       <tr class="${estado(m)}">
         <td>${esc(m.fechas)}</td>
-        <td><b>${esc(m.codigo)}. ${esc(m.titulo)}</b>${estado(m) === "actual" ? ' <span class="nuevo">¡AHORA!</span>' : ""}<br><span class="chico">${esc(m.contenidos)}</span></td>
+        <td><b>${esc(m.codigo)}. ${esc(m.titulo)}</b>${m.optativo ? ' <span class="optativo">OPTATIVO</span>' : ""}${estado(m) === "actual" ? ' <span class="nuevo">¡AHORA!</span>' : ""}<br><span class="chico">${esc(m.contenidos)}</span></td>
         <td class="chico ocultar-movil">${esc(m.aplicacion)}</td>
         <td class="chico ocultar-movil">${esc(m.chiang)}</td>
         <td class="chico">${m.caf ? esc(m.caf) : "—"}</td>
@@ -52,7 +52,7 @@
             <li>${TIPOS[r.tipo] || "🔗"} <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.titulo)}</a>${r.nuevo ? ' <span class="nuevo">NEW!</span>' : ""}</li>`).join("")}</ul>`
         : `<span class="gris">en preparación · disponible desde el ${fechaLarga(m.desde)}</span>`;
       return `<tr class="${estado(m)}" id="mod-${esc(m.id)}">
-        <td><b>${esc(m.codigo)}. ${esc(m.titulo)}</b><br><span class="chico">${esc(m.fechas)}${m.caf ? " · CAF: " + esc(m.caf) : ""}</span></td>
+        <td><b>${esc(m.codigo)}. ${esc(m.titulo)}</b>${m.optativo ? ' <span class="optativo">OPTATIVO</span>' : ""}<br><span class="chico">${esc(m.fechas)}${m.caf ? " · CAF: " + esc(m.caf) : ""}</span></td>
         <td>${celda}</td></tr>`;
     }).join("");
     return `<tr class="fase"><td colspan="2">${esc(f.nombre)} · ${esc(f.fechas)}</td></tr>${mods}`;
