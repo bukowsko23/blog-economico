@@ -10,7 +10,7 @@
   document.querySelectorAll("[data-corto]").forEach((el) => (el.textContent = SITIO.nombreCorto || ""));
   document.querySelectorAll("[data-lema]").forEach((el) => (el.textContent = SITIO.lema));
   document.querySelectorAll("[data-discord]").forEach((el) => (el.href = SITIO.discord));
-  document.title = SITIO.nombre + " · Matemáticas para Economía";
+  const enMaterial = !!$("#tabla-material") && !$("#cronograma-fases");
   $("#actualizado").textContent = SITIO.actualizado || "";
 
   // Letrero
@@ -23,8 +23,8 @@
   const fechaLarga = (iso) => { const [, mm, dd] = iso.split("-").map(Number); return dd + " de " + MESES[mm - 1]; };
   const dias = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400000);
 
-  // Cronograma: una tabla por fase
-  $("#cronograma-fases").innerHTML = FASES.map((f) => {
+  // Cronograma: una tabla por fase (solo en el inicio)
+  if ($("#cronograma-fases")) $("#cronograma-fases").innerHTML = FASES.map((f) => {
     const filas = MODULOS.filter((m) => m.fase === f.id).map((m) => `
       <tr class="${estado(m)}">
         <td>${esc(m.fechas)}</td>
@@ -57,7 +57,9 @@
     }).join("");
     return `<tr class="fase"><td colspan="2">${esc(f.nombre)} · ${esc(f.fechas)}</td></tr>${mods}`;
   }).join("");
-  $("#tabla-material").innerHTML = `<tr><th>Módulo</th><th>Material</th></tr>${filasMaterial}`;
+  if ($("#tabla-material")) $("#tabla-material").innerHTML = `<tr><th>Módulo</th><th>Material</th></tr>${filasMaterial}`;
+  // El letrero de "en construcción" se oculta en cuanto haya algún material
+  if ($("#aviso-construccion") && MODULOS.some((m) => m.material.length)) $("#aviso-construccion").hidden = true;
 
   // Cuadro de aviso y contador del pie
   const actual = MODULOS.filter((m) => m.codigo !== "D").find((m) => estado(m) === "actual");
@@ -70,12 +72,34 @@
   } else if (hoy <= SITIO.fin) {
     const n = dias(SITIO.inicio, hoy) + 1;
     aviso.innerHTML = actual
-      ? `📌 Esta semana: <span class="num">${esc(actual.codigo)}. ${esc(actual.titulo)}</span> <a href="#mod-${esc(actual.id)}">Ir al material</a>`
-      : `📌 Día ${n} del curso. Revisa el <a href="#cronograma">cronograma</a>.`;
+      ? `📌 Esta semana: <span class="num">${esc(actual.codigo)}. ${esc(actual.titulo)}</span> <a href="${enMaterial ? "" : "material.html"}#mod-${esc(actual.id)}">Ir al material</a>`
+      : `📌 Día ${n} del curso. Revisa el <a href="index.html#cronograma">cronograma</a>.`;
     contador = `Hoy es el día <span class="contador">${String(n).padStart(6, "0")}</span> del curso`;
   } else {
-    aviso.innerHTML = `🎉 <span class="num">¡Curso finalizado!</span> Todo el material sigue disponible abajo.`;
+    aviso.innerHTML = `🎉 <span class="num">¡Curso finalizado!</span> Todo el material sigue disponible en la <a href="material.html">página de material</a>.`;
     contador = `Curso finalizado · <span class="contador">${String(MODULOS.length - 2).padStart(6, "0")}</span> módulos completados`;
   }
   $("#contador").innerHTML = contador;
+
+  // Rastro de estrellitas que sigue al cursor (solo con mouse y sin "reducir movimiento")
+  const tranquilo = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const conMouse = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  if (!tranquilo && conMouse) {
+    const SIMBOLOS = ["★", "✦", "∫", "∑", "π", "✧"];
+    const COLORES = ["#ffc94a", "#2bc4a8", "#ff2a2a", "#000080"];
+    let ultimo = 0;
+    document.addEventListener("mousemove", (e) => {
+      const ahora = Date.now();
+      if (ahora - ultimo < 45) return;
+      ultimo = ahora;
+      const st = document.createElement("span");
+      st.className = "estrella";
+      st.textContent = SIMBOLOS[Math.floor(Math.random() * SIMBOLOS.length)];
+      st.style.left = e.pageX + "px";
+      st.style.top = e.pageY + "px";
+      st.style.color = COLORES[Math.floor(Math.random() * COLORES.length)];
+      document.body.appendChild(st);
+      setTimeout(() => st.remove(), 900);
+    });
+  }
 })();
