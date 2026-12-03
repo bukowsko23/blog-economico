@@ -5,9 +5,9 @@
   el enlace de Discord o subir material nuevo.
 
   Para agregar material a un módulo:
-    1. Sube el archivo (PDF, etc.) a la carpeta material/<módulo>/  (por ejemplo material/m1/)
+    1. En Google Drive, comparte la carpeta o el archivo como "Cualquier persona con el enlace" y copia el enlace.
     2. Agrega una línea en la lista "material" de ese módulo, por ejemplo:
-         { titulo: "Cuadernillo M1", url: "material/m1/cuadernillo.pdf", tipo: "pdf" },
+         { titulo: "Carpeta del Módulo 1", url: "https://drive.google.com/drive/folders/...", tipo: "enlace" },
        Tipos disponibles: "pdf", "video", "ejercicios", "enlace"
        Agrega  nuevo: true  para que salga la etiqueta parpadeante NEW!
     3. Guarda los cambios (commit). La página se actualiza sola en uno o dos minutos.

@@ -4,13 +4,15 @@ Sitio del curso de verano (18 dic 2026 – 5 feb 2027, de lunes a viernes). Es u
 
 ## Cómo subir material
 
-1. Entra a la carpeta `material/` y luego a la del módulo (`m1`, `m2`, …). Pulsa **Add file → Upload files** y sube tu PDF.
+El material vive en carpetas de tu Google Drive.
+
+1. En Drive, abre la carpeta o el archivo del módulo, pulsa **Compartir** y elige **Cualquier persona con el enlace · Lector**. Copia el enlace.
 2. Abre `contenido.js`, pulsa el lápiz para editar y, en el módulo que corresponda, agrega una línea dentro de `material: [ ]`:
 
    ```js
    material: [
-     { titulo: "Cuadernillo M1", url: "material/m1/cuadernillo.pdf", tipo: "pdf" },
-     { titulo: "Video: factorización", url: "https://youtu.be/...", tipo: "video" },
+     { titulo: "Carpeta del Módulo 1", url: "https://drive.google.com/drive/folders/...", tipo: "enlace", nuevo: true },
+     { titulo: "Guía del lunes", url: "https://drive.google.com/file/d/.../view", tipo: "pdf" },
    ],
    ```
 
@@ -36,4 +38,4 @@ Arriba de `contenido.js` está el bloque `SITIO`:
 | `estilos.css` | Diseño retro de los 90 (tablas biseladas, letrero, botoncitos) |
 | `img/icono.svg` | Icono de Mathconomía (la integral) |
 | `img/fondo.svg` | Papel tapiz de integrales |
-| `material/` | Archivos del curso, una carpeta por módulo |
+| `material/` | Carpetas de respaldo por módulo (el material principal está en Drive) |
