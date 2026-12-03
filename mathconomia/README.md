@@ -1,6 +1,6 @@
 # Mathconomía · Matemáticas para Economía
 
-Sitio del curso de verano gratuito y a tu ritmo (21 dic 2026 – 6 feb 2027). Es una página estática: no necesita instalar nada y se publica con GitHub Pages.
+Sitio del curso de verano (18 dic 2026 – 5 feb 2027, de lunes a viernes). Es una página estática: no necesita instalar nada y se publica con GitHub Pages.
 
 ## Cómo subir material
 

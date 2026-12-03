@@ -51,7 +51,7 @@
             <li>${TIPOS[r.tipo] || "🔗"} <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.titulo)}</a>${r.nuevo ? ' <span class="nuevo">NEW!</span>' : ""}</li>`).join("")}</ul>`
         : `<span class="gris">en preparación · disponible desde el ${fechaLarga(m.desde)}</span>`;
       return `<tr class="${estado(m)}" id="mod-${esc(m.id)}">
-        <td><b>${esc(m.codigo)}. ${esc(m.titulo)}</b><br><span class="chico">${esc(m.fechas)} · CAF: ${esc(m.caf)}</span></td>
+        <td><b>${esc(m.codigo)}. ${esc(m.titulo)}</b><br><span class="chico">${esc(m.fechas)}${m.caf ? " · CAF: " + esc(m.caf) : ""}</span></td>
         <td>${celda}</td></tr>`;
     }).join("");
     return `<tr class="fase"><td colspan="2">${esc(f.nombre)} · ${esc(f.fechas)}</td></tr>${mods}`;
@@ -64,7 +64,7 @@
   let contador;
   if (hoy < SITIO.inicio) {
     const n = dias(hoy, SITIO.inicio);
-    aviso.innerHTML = `⏳ Faltan <span class="num">${n} ${n === 1 ? "día" : "días"}</span> para empezar. ¡Únete al <a href="${esc(SITIO.discord)}" target="_blank" rel="noopener">Discord</a> y crea tu cuenta en CAF!`;
+    aviso.innerHTML = `⏳ Faltan <span class="num">${n} ${n === 1 ? "día" : "días"}</span> para empezar. ¡Únete al <a href="${esc(SITIO.discord)}" target="_blank" rel="noopener">Discord</a> para no perderte nada!`;
     contador = `Faltan <span class="contador">${String(n).padStart(6, "0")}</span> días para el inicio del curso`;
   } else if (hoy <= SITIO.fin) {
     const n = dias(SITIO.inicio, hoy) + 1;
