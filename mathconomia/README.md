@@ -24,7 +24,8 @@ El material vive en carpetas de tu Google Drive.
 Arriba de `contenido.js` está el bloque `SITIO`:
 
 - `discord`: la invitación a tu servidor.
-- `discordAbre`: fecha en que abre el Discord. Antes de ese día, los botones dicen "abre el 18 de diciembre" y no llevan a ningún lado; desde ese día llevan a la invitación.
+- `discordAbre`: fecha en que abre el Discord. Antes de ese día, los botones dicen "abre el 18 de diciembre" y llevan a la casilla «Avísame el 18» (`#avisame`); desde ese día llevan a la invitación.
+- `preaviso`: conexión de la casilla «Avísame el 18» con el formulario de Google (dirección de envío y nombres de los campos). Sale del script `formulario/crear_preaviso.gs`; no hace falta tocarlo.
 - `novedades`: las frases del letrero amarillo que corre arriba.
 - `actualizado`: la fecha que sale al pie de la página.
 - `nombre` y `nombreCorto`: Mathconomía y MathEco.

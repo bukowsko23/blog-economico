@@ -17,7 +17,7 @@ const SITIO = {
   nombre: "Mathconomía",
   nombreCorto: "MathEco",
   lema: "Curso de verano gratuito de Matemáticas para Economía · MathEco · Bolivia",
-  actualizado: "3 de diciembre de 2026",          // cámbialo cuando subas algo nuevo
+  actualizado: "4 de diciembre de 2026",          // cámbialo cuando subas algo nuevo
   discord: "https://discord.gg/TU-INVITACION",   // reemplazar con la invitación real
   discordAbre: "2026-12-18",                     // antes de esta fecha los botones dicen "abre el 18 de dic"
   // Casilla "Avísame el 18": se llena con lo que entrega el script formulario/crear_preaviso.gs
