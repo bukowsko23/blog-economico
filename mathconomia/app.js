@@ -27,10 +27,10 @@
   const aperturaDiscord = SITIO.discordAbre ? fechaLarga(SITIO.discordAbre) : "";
   document.querySelectorAll("[data-discord]").forEach((el) => {
     if (discordAbierto) { el.href = SITIO.discord; return; }
-    el.removeAttribute("href");
+    el.href = (enMaterial ? "index.html" : "") + "#avisame";
     el.removeAttribute("target");
     el.classList.add("discord-pronto");
-    el.title = "El Discord abre el " + aperturaDiscord;
+    el.title = "El Discord abre el " + aperturaDiscord + ". Déjanos tu correo y te avisamos.";
     const img = el.querySelector("img");
     if (img) { img.src = img.src.replace("discord.svg", "discord_pronto.svg"); img.alt = "El Discord abre el " + aperturaDiscord; img.width = 140; img.height = 64; }
     else if (el.textContent.trim() === "Discord") el.textContent = "Discord (abre el " + aperturaDiscord + ")";
@@ -80,7 +80,7 @@
   let contador;
   if (hoy < SITIO.inicio) {
     const n = dias(hoy, SITIO.inicio);
-    aviso.innerHTML = `⏳ Faltan <span class="num">${n} ${n === 1 ? "día" : "días"}</span> para empezar. ${discordAbierto ? '¡Únete al <a href="' + esc(SITIO.discord) + '" target="_blank" rel="noopener">Discord</a> para no perderte nada!' : 'El Discord abre ese mismo día.'}`;
+    aviso.innerHTML = `⏳ Faltan <span class="num">${n} ${n === 1 ? "día" : "días"}</span> para empezar. ${discordAbierto ? '¡Únete al <a href="' + esc(SITIO.discord) + '" target="_blank" rel="noopener">Discord</a> para no perderte nada!' : 'El Discord abre ese mismo día: <a href="#avisame">déjanos tu correo</a> y te avisamos.'}`;
     contador = `Faltan <span class="contador">${String(n).padStart(6, "0")}</span> días para el inicio del curso`;
   } else if (hoy <= SITIO.fin) {
     const n = dias(SITIO.inicio, hoy) + 1;
@@ -93,6 +93,32 @@
     contador = `Curso finalizado · <span class="contador">${String(MODULOS.length - 2).padStart(6, "0")}</span> módulos completados`;
   }
   $("#contador").innerHTML = contador;
+
+  // Casilla "Avísame el 18" (envía a un Google Form)
+  const formAv = $("#form-avisame");
+  if (formAv) {
+    const cfg = SITIO.preaviso || { envio: "", campos: {} };
+    const c = cfg.campos || {};
+    const ref = (new URLSearchParams(location.search).get("ref") || "").slice(0, 40);
+    $("#av-ref").value = ref;
+    [["#av-correo", c.correo], ["#av-wsp", c.whatsapp], ["#av-ciudad", c.ciudad], ["#av-ref", c.ref]].forEach(([sel, nombre]) => { if (nombre) $(sel).name = nombre; });
+    if (cfg.envio) formAv.action = cfg.envio;
+    const msg = $("#av-mensaje");
+    formAv.addEventListener("input", () => { if (msg.classList.contains("error")) { msg.textContent = ""; msg.className = "av-mensaje centro"; } });
+    formAv.addEventListener("submit", (e) => {
+      const correo = $("#av-correo"), ciudad = $("#av-ciudad");
+      if (!correo.value.trim() || !correo.checkValidity()) { e.preventDefault(); msg.className = "av-mensaje centro error"; msg.textContent = "Revisa tu correo, parece incompleto."; correo.focus(); return; }
+      if (!ciudad.value) { e.preventDefault(); msg.className = "av-mensaje centro error"; msg.textContent = "Elige tu ciudad."; ciudad.focus(); return; }
+      if (!cfg.envio || !c.correo) { e.preventDefault(); msg.className = "av-mensaje centro error"; msg.textContent = "La casilla todavía no está conectada. ¡Vuelve pronto!"; return; }
+      // El formulario se envía al Google Form en un marco oculto; mostramos el aviso de éxito
+      setTimeout(() => {
+        formAv.querySelector("table").hidden = true;
+        formAv.querySelector("button").hidden = true;
+        msg.className = "av-mensaje centro ok";
+        msg.innerHTML = '<img src="img/gifs/nuevo.svg" alt="" width="60" height="60"><br><b>¡Listo!</b> Te avisamos el 18 de diciembre con la invitación al Discord y el enlace de Zoom.';
+      }, 600);
+    });
+  }
 
   // Rastro de estrellitas que sigue al cursor (solo con mouse y sin "reducir movimiento")
   const tranquilo = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
