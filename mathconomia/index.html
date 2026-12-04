@@ -22,7 +22,8 @@
   <hr class="arcoiris">
   <div class="desfile" aria-hidden="true"><span>∫ f(x) dx · ∂U/∂x = λp · Σ aᵢⱼxⱼ + d = x · e^{rt} · lim Δy/Δx · max π(q) · Y = AKᵅL¹⁻ᵅ · dP/dt = k(D−S) · ∫ f(x) dx · ∂U/∂x = λp · Σ aᵢⱼxⱼ + d = x · e^{rt} · lim Δy/Δx · max π(q) · Y = AKᵅL¹⁻ᵅ · dP/dt = k(D−S) ·&nbsp;</span></div>
 
-  <p class="menu">[ <a href="#info">Información</a> | <a href="#como">¿Cómo funciona?</a> | <a href="#cronograma">Cronograma</a> | <a href="material.html" target="_blank">📚 Material</a> | <a href="#caf">Certificación CAF</a> | <a href="#enlaces">Enlaces</a> | <a data-discord href="#" target="_blank" rel="noopener">Discord</a> | <a href="../">Mi blog</a> ]</p>
+  <p class="menu">[ <a href="#info">Información</a> | <a href="#avisame">📬 Avísame el 18</a> | <a href="#como">¿Cómo funciona?</a> | <a href="#cronograma">Cronograma</a> | <a href="material.html" target="_blank">📚 Material</a> | <a href="#caf">Certificación CAF</a> | <a href="#enlaces">Enlaces</a> | <a data-discord href="#" target="_blank" rel="noopener">Discord</a> | <a href="../">Mi blog</a> ]</p>
+
 
   <h2 id="info">📐 Información general</h2>
   <table class="ficha">
@@ -38,6 +39,7 @@
     <tr><th>Evaluación</th><td>Cuestionarios diarios 40 % · examen final 60 % · aprobación con 60 % y constancia digital de Mathconomía</td></tr>
     <tr><th>Requisitos</th><td>Internet, Zoom, una cuenta gratuita de Discord y una cuenta en la plataforma de capacitaciones de CAF</td></tr>
   </table>
+
 
   <div class="cuadro-aviso" id="contador-curso"></div>
 
@@ -94,6 +96,26 @@
     <li>Excel (Solver): para programación lineal</li>
     <li>Sydsæter y Hammond, <i>Matemáticas para el análisis económico</i>: ejercicios adicionales</li>
   </ul>
+
+  <h2 id="avisame">📬 ¡Avísame el 18!</h2>
+  <div class="avisame">
+    <p>El Discord y el curso abren el <b>viernes 18 de diciembre</b>. Déjanos tu correo y ese día te enviamos la invitación al Discord y el enlace de Zoom.</p>
+    <form id="form-avisame" method="POST" target="envio-oculto" novalidate>
+      <table class="ficha form-ficha">
+        <tr><th><label for="av-correo">Correo *</label></th><td><input id="av-correo" type="email" required autocomplete="email" placeholder="tucorreo@gmail.com"></td></tr>
+        <tr><th><label for="av-wsp">WhatsApp</label></th><td><input id="av-wsp" type="tel" autocomplete="tel" inputmode="tel" placeholder="Opcional, por si el correo cae en spam"></td></tr>
+        <tr><th><label for="av-ciudad">Ciudad *</label></th><td><select id="av-ciudad" required>
+          <option value="">— Elige —</option>
+          <option>La Paz</option><option>El Alto</option><option>Cochabamba</option><option>Santa Cruz</option><option>Oruro</option><option>Potosí</option><option>Sucre</option><option>Tarija</option><option>Trinidad</option><option>Cobija</option><option>Otra</option>
+        </select></td></tr>
+      </table>
+      <input id="av-ref" type="hidden">
+      <p class="centro"><button type="submit" class="boton-retro">📨 Avísame el 18</button></p>
+      <p class="chico centro">Solo usaremos tus datos para enviarte la invitación al curso.</p>
+      <p class="av-mensaje centro" id="av-mensaje" role="status" aria-live="polite"></p>
+    </form>
+    <iframe name="envio-oculto" title="Envío del formulario" hidden></iframe>
+  </div>
 
   <hr class="arcoiris">
   <div class="pie">

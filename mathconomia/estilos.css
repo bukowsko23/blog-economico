@@ -217,3 +217,14 @@ hr.arcoiris { background-size: 200% 100%; animation: arcoiris 4s linear infinite
 }
 .columna-gifs { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .discord-pronto { color: #5865f2 !important; text-decoration: none; cursor: help; }
+
+/* Casilla "Avísame el 18" */
+.avisame { border: 4px ridge var(--verde); background: #f0fffb; padding: 12px 14px; }
+.avisame p { margin: 6px 0; }
+.form-ficha input, .form-ficha select { width: 100%; font: 16px "Times New Roman", serif; padding: 4px 6px; border: 2px inset #ccc; background: #fff; }
+.form-ficha th { width: 120px; }
+.boton-retro { font: bold 17px Arial, Helvetica, sans-serif; padding: 8px 18px; background: var(--ambar); color: #000; border: 3px outset #ffe28a; cursor: pointer; animation: latido 1.2s ease-in-out infinite; }
+.boton-retro:active { border-style: inset; }
+.av-mensaje.error { color: var(--rojo); font-weight: bold; }
+.av-mensaje.ok { color: #006b55; font-size: 18px; }
+@media (prefers-reduced-motion: reduce) { .boton-retro { animation: none; } }
