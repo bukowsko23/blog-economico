@@ -22,8 +22,8 @@ const SITIO = {
   discordAbre: "2026-12-18",                     // antes de esta fecha los botones dicen "abre el 18 de dic"
   // Casilla "Avísame el 18": se llena con lo que entrega el script formulario/crear_preaviso.gs
   preaviso: {
-    envio: "",            // dirección .../formResponse del Google Form
-    campos: { correo: "", whatsapp: "", ciudad: "", ref: "" },   // identificadores entry.NNNN
+    envio: "https://docs.google.com/forms/d/e/1FAIpQLSc3QBxUYPjY173WsLdMsvwZptqLP_bTNcyjn5nRuxApESciag/formResponse",
+    campos: { correo: "entry.270129940", whatsapp: "entry.82943462", ciudad: "entry.80925578", ref: "entry.834676730" },
   },
   inicio: "2026-12-18",
   fin: "2027-02-05",
