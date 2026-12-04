@@ -24,6 +24,7 @@ El material vive en carpetas de tu Google Drive.
 Arriba de `contenido.js` está el bloque `SITIO`:
 
 - `discord`: la invitación a tu servidor.
+- `discordAbre`: fecha en que abre el Discord. Antes de ese día, los botones dicen "abre el 18 de diciembre" y no llevan a ningún lado; desde ese día llevan a la invitación.
 - `novedades`: las frases del letrero amarillo que corre arriba.
 - `actualizado`: la fecha que sale al pie de la página.
 - `nombre` y `nombreCorto`: Mathconomía y MathEco.

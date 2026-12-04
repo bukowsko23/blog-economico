@@ -9,7 +9,6 @@
   document.querySelectorAll("[data-nombre]").forEach((el) => (el.textContent = SITIO.nombre));
   document.querySelectorAll("[data-corto]").forEach((el) => (el.textContent = SITIO.nombreCorto || ""));
   document.querySelectorAll("[data-lema]").forEach((el) => (el.textContent = SITIO.lema));
-  document.querySelectorAll("[data-discord]").forEach((el) => (el.href = SITIO.discord));
   const enMaterial = !!$("#tabla-material") && !$("#cronograma-fases");
   $("#actualizado").textContent = SITIO.actualizado || "";
 
@@ -22,6 +21,20 @@
   const MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
   const fechaLarga = (iso) => { const [, mm, dd] = iso.split("-").map(Number); return dd + " de " + MESES[mm - 1]; };
   const dias = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400000);
+
+  // Discord: antes de la fecha de apertura, los botones avisan que abre el 18 de diciembre
+  const discordAbierto = !SITIO.discordAbre || hoy >= SITIO.discordAbre;
+  const aperturaDiscord = SITIO.discordAbre ? fechaLarga(SITIO.discordAbre) : "";
+  document.querySelectorAll("[data-discord]").forEach((el) => {
+    if (discordAbierto) { el.href = SITIO.discord; return; }
+    el.removeAttribute("href");
+    el.removeAttribute("target");
+    el.classList.add("discord-pronto");
+    el.title = "El Discord abre el " + aperturaDiscord;
+    const img = el.querySelector("img");
+    if (img) { img.src = img.src.replace("discord.svg", "discord_pronto.svg"); img.alt = "El Discord abre el " + aperturaDiscord; img.width = 140; img.height = 64; }
+    else if (el.textContent.trim() === "Discord") el.textContent = "Discord (abre el " + aperturaDiscord + ")";
+  });
 
   // Cronograma: una tabla por fase (solo en el inicio)
   if ($("#cronograma-fases")) $("#cronograma-fases").innerHTML = FASES.map((f) => {
@@ -67,7 +80,7 @@
   let contador;
   if (hoy < SITIO.inicio) {
     const n = dias(hoy, SITIO.inicio);
-    aviso.innerHTML = `⏳ Faltan <span class="num">${n} ${n === 1 ? "día" : "días"}</span> para empezar. ¡Únete al <a href="${esc(SITIO.discord)}" target="_blank" rel="noopener">Discord</a> para no perderte nada!`;
+    aviso.innerHTML = `⏳ Faltan <span class="num">${n} ${n === 1 ? "día" : "días"}</span> para empezar. ${discordAbierto ? '¡Únete al <a href="' + esc(SITIO.discord) + '" target="_blank" rel="noopener">Discord</a> para no perderte nada!' : 'El Discord abre ese mismo día.'}`;
     contador = `Faltan <span class="contador">${String(n).padStart(6, "0")}</span> días para el inicio del curso`;
   } else if (hoy <= SITIO.fin) {
     const n = dias(SITIO.inicio, hoy) + 1;
