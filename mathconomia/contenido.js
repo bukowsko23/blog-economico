@@ -17,9 +17,9 @@ const SITIO = {
   nombre: "Mathconomía",
   nombreCorto: "MathEco",
   lema: "Curso de verano gratuito de Matemáticas para Economía · MathEco · Bolivia",
-  actualizado: "3 de diciembre de 2026",          // cámbialo cuando subas algo nuevo
-  discord: "https://discord.gg/TU-INVITACION",   // reemplazar con la invitación real
-  discordAbre: "2026-12-18",                     // antes de esta fecha los botones dicen "abre el 18 de dic"
+  actualizado: "18 de diciembre de 2026",          // cámbialo cuando subas algo nuevo
+  discord: "https://discord.gg/23PPE3auGG",       // invitación permanente al servidor Economichi
+  discordAbre: "2026-12-17",                     // antes de esta fecha los botones dicen "abre el 18 de dic"
   // Casilla "Avísame el 18": se llena con lo que entrega el script formulario/crear_preaviso.gs
   preaviso: {
     envio: "https://docs.google.com/forms/d/e/1FAIpQLSc3QBxUYPjY173WsLdMsvwZptqLP_bTNcyjn5nRuxApESciag/formResponse",
@@ -30,8 +30,9 @@ const SITIO = {
   // Frases del letrero que corre arriba. Agrega o quita las que quieras.
   novedades: [
     "¡¡NUEVO!! El curso es 100 % gratuito",
-    "Empezamos el viernes 18 de diciembre con el diagnóstico y la primera sesión por Zoom",
-    "El servidor de Discord abre el viernes 18 de diciembre",
+    "¡¡HOY EMPEZAMOS!! Viernes 18 de diciembre: diagnóstico y primera sesión por Zoom",
+    "El Discord ya está abierto: únete a Economichi y marca Mathconomía",
+    "La hora y el enlace del Zoom se publican en #anuncios del Discord",
     "Sala de estudio en Discord abierta todos los días, de lunes a viernes",
     "Banco de ejercicios nuevo cada viernes",
   ],
