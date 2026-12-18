@@ -31,6 +31,12 @@ const SITIO = {
     campos: { nombre: "entry.1464958408", discord: "entry.1427102447", correo: "entry.811608733", puntaje: "entry.666805301", modulos: "entry.238665657", respuestas: "entry.1145951695" },
     umbralDirectoM3: 4,                          // puntos en M1+M2 (de 6) para sugerir empezar en el M3
   },
+  // Clase en vivo (clase.html): una entrada por clase; pdf = diapositivas exportadas en PDF dentro de material/
+  clases: [
+    { id: "m1-s1", modulo: "m1", titulo: "M1 · Sesión 1 · Aritmética, fracciones y porcentajes", fecha: "18 dic", pdf: "material/m1/m1_s1_diapositivas.pdf" },
+  ],
+  // Subida automática del PDF anotado a Drive: URL /exec de formulario/subir_material_clases.gs
+  subida: { url: "" },
   inicio: "2026-12-18",
   fin: "2027-02-05",
   // Frases del letrero que corre arriba. Agrega o quita las que quieras.

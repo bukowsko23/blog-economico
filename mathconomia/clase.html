@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clase en vivo · Mathconomía</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="caja" id="portada-clase">
+  <p class="centro"><a href="material.html"><img src="img/gifs/integral_gira.svg" alt="Volver al material" width="70" height="70"></a></p>
+  <h1>🎥 <span class="arcoiris-texto">Clase en vivo</span></h1>
+  <p class="centro lema"><span data-nombre>Mathconomía</span> · Diapositivas de cada clase</p>
+  <div class="letrero" aria-label="Novedades"><div class="letrero-texto" id="letrero"></div></div>
+  <hr class="arcoiris">
+  <p class="menu">[ <a href="index.html">🏠 Inicio</a> | <a href="material.html">📚 Material</a> | <a data-discord href="#" target="_blank" rel="noopener">Discord</a> ]</p>
+  <p class="centro chico">🔒 Página privada de la docente: no está enlazada en el sitio. Guárdala en tus marcadores.</p>
+  <div id="contador-curso" hidden></div>
+
+  <h2>📺 Elige la clase</h2>
+  <div class="tabla-envoltura"><table class="tabla" id="lista-clases"></table></div>
+
+  <div class="cuadro-aviso chico">
+    <b>Atajos:</b> rueda del mouse, ← → o espacio = cambiar lámina · <b>L</b> láser · <b>P</b> lápiz · <b>H</b> resaltador · <b>E</b> goma · <b>1 2 3</b> colores · <b>Ctrl+Z</b> deshacer · <b>F</b> pantalla completa · <b>Esc</b> salir.<br>
+    Tus anotaciones se guardan solas en este navegador. Con <b>💾</b> descargas el PDF con tus trazos y con <b>📤</b> lo subes al material del módulo (pide tu clave la primera vez).
+  </div>
+
+  <hr class="arcoiris">
+  <div class="pie">
+    <p id="contador"></p>
+    <p><small>Última actualización: <span id="actualizado"></span> · Hecho en Bolivia 🇧🇴</small></p>
+  </div>
+</div>
+
+<div id="escenario" hidden>
+  <div id="lienzo-caja">
+    <canvas id="c-pdf"></canvas>
+    <canvas id="c-tinta"></canvas>
+    <canvas id="c-laser"></canvas>
+  </div>
+  <div id="barra-clase" role="toolbar" aria-label="Herramientas de la clase">
+    <button data-acc="prev" title="Lámina anterior (←)">◀</button>
+    <span id="pagina">1 / 1</span>
+    <button data-acc="next" title="Lámina siguiente (→)">▶</button>
+    <span class="sep"></span>
+    <button data-tool="mouse" title="Solo mirar (M)">🖱️</button>
+    <button data-tool="laser" title="Puntero láser (L)">🔴</button>
+    <button data-tool="lapiz" title="Lápiz (P)">✏️</button>
+    <button data-tool="resaltador" title="Resaltador (H)">🖍️</button>
+    <button data-tool="goma" title="Goma (E)">🧽</button>
+    <span class="sep"></span>
+    <button data-color="#d00000" class="color" style="background:#d00000" title="Rojo (1)"></button>
+    <button data-color="#0033cc" class="color" style="background:#0033cc" title="Azul (2)"></button>
+    <button data-color="#008a5e" class="color" style="background:#008a5e" title="Verde (3)"></button>
+    <span class="sep"></span>
+    <button data-acc="deshacer" title="Deshacer (Ctrl+Z)">↶</button>
+    <button data-acc="limpiar" title="Borrar todo en esta lámina">🗑️</button>
+    <button data-acc="full" title="Pantalla completa (F)">⛶</button>
+    <button data-acc="guardar" title="Descargar PDF anotado">💾</button>
+    <button data-acc="subir" title="Subir el PDF anotado al material del curso">📤</button>
+    <button data-acc="salir" title="Salir (Esc)">✖</button>
+  </div>
+  <p id="aviso-clase" role="status"></p>
+</div>
+
+<script src="contenido.js"></script>
+<script src="app.js"></script>
+<script src="vendor/pdf-lib.min.js"></script>
+<script type="module" src="clase.js"></script>
+</body>
+</html>

@@ -246,3 +246,21 @@ a.boton-retro { display: inline-block; text-decoration: none; }
 .diag-detalle { list-style: none; padding-left: 0; }
 .diag-detalle li { margin: 8px 0; padding: 6px 8px; border-left: 5px solid var(--verde); background: #f0fffb; }
 .diag-detalle li.mal { border-left-color: var(--rojo); background: #fff2f2; }
+
+/* Clase en vivo */
+#escenario { position: fixed; inset: 0; background: #14141f; display: flex; align-items: center; justify-content: center; z-index: 50; }
+#escenario[hidden] { display: none; }
+#lienzo-caja { position: relative; }
+#lienzo-caja canvas { position: absolute; left: 0; top: 0; }
+#c-laser { touch-action: none; }
+#barra-clase { position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; padding: 5px 8px; background: var(--gris); border: 3px outset #eee; box-shadow: 3px 3px 0 #000; opacity: .35; transition: opacity .2s; font: bold 15px Arial, sans-serif; z-index: 60; }
+#barra-clase:hover { opacity: 1; }
+#barra-clase button { font-size: 18px; min-width: 34px; height: 32px; background: var(--gris); border: 2px outset #eee; cursor: pointer; padding: 0 6px; }
+#barra-clase button:active, #barra-clase button.activo { border-style: inset; background: #fff6d6; }
+#barra-clase .color { width: 26px; min-width: 26px; height: 26px; border-radius: 50%; }
+#barra-clase .color.activo { outline: 3px solid #000; }
+#barra-clase .sep { width: 2px; height: 26px; background: var(--gris-oscuro); margin: 0 4px; }
+#pagina { min-width: 62px; text-align: center; font-family: "Courier New", monospace; }
+#aviso-clase { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); margin: 0; background: var(--ambar); border: 2px solid #000; padding: 4px 12px; font: bold 16px Arial, sans-serif; opacity: 0; transition: opacity .3s; z-index: 61; }
+#aviso-clase.ver { opacity: 1; }
+body.en-clase .estrella { display: none; }

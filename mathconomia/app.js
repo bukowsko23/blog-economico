@@ -71,6 +71,20 @@
     return `<tr class="fase"><td colspan="2">${esc(f.nombre)} · ${esc(f.fechas)}</td></tr>${mods}`;
   }).join("");
   if ($("#tabla-material")) $("#tabla-material").innerHTML = `<tr><th>Módulo</th><th>Material</th></tr>${filasMaterial}`;
+  // Material subido desde la clase en vivo (PDF anotados en Drive), se agrega a su módulo
+  if ($("#tabla-material") && SITIO.subida && SITIO.subida.url) {
+    fetch(SITIO.subida.url).then((r) => r.json()).then((lista) => {
+      lista.forEach((m) => {
+        const fila = document.getElementById("mod-" + m.modulo);
+        if (!fila || !/^https:\/\/(drive|docs)\.google\.com\//.test(m.url)) return;
+        const celda = fila.children[1];
+        let ul = celda.querySelector("ul");
+        if (!ul) { celda.innerHTML = '<ul class="material-lista"></ul>'; ul = celda.querySelector("ul"); }
+        ul.insertAdjacentHTML("beforeend", `<li>🎥 <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.titulo)} (diapositivas de la clase)</a> <span class="nuevo">NEW!</span></li>`);
+      });
+      if ($("#aviso-construccion") && lista.length) $("#aviso-construccion").hidden = true;
+    }).catch(() => {});
+  }
   // El letrero de "en construcción" se oculta en cuanto haya algún material
   if ($("#aviso-construccion") && MODULOS.some((m) => m.material.length)) $("#aviso-construccion").hidden = true;
 
