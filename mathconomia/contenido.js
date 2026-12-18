@@ -27,8 +27,8 @@ const SITIO = {
   },
   // Diagnóstico de entrada (diagnostico.html): se llena con lo que entrega el script formulario/crear_registro_diagnostico.gs
   diagnostico: {
-    envio: "",                                   // .../formResponse
-    campos: { nombre: "", discord: "", correo: "", puntaje: "", modulos: "", respuestas: "" },
+    envio: "https://docs.google.com/forms/d/e/1FAIpQLSf3ZQp9stXdOwhqu2EVE63A9zgjfwNlYID-hGpYhaSSsgfY1A/formResponse",
+    campos: { nombre: "entry.1464958408", discord: "entry.1427102447", correo: "entry.811608733", puntaje: "entry.666805301", modulos: "entry.238665657", respuestas: "entry.1145951695" },
     umbralDirectoM3: 4,                          // puntos en M1+M2 (de 6) para sugerir empezar en el M3
   },
   inicio: "2026-12-18",
