@@ -264,3 +264,16 @@ a.boton-retro { display: inline-block; text-decoration: none; }
 #aviso-clase { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); margin: 0; background: var(--ambar); border: 2px solid #000; padding: 4px 12px; font: bold 16px Arial, sans-serif; opacity: 0; transition: opacity .3s; z-index: 61; }
 #aviso-clase.ver { opacity: 1; }
 body.en-clase .estrella { display: none; }
+
+/* Recuadro pequeño de videos guía */
+.video-guia {
+  max-width: 420px;
+  margin: 16px auto;
+  padding: 8px 12px 12px;
+  background: var(--papel);
+  border: 3px outset var(--gris-claro);
+  box-shadow: 3px 3px 0 var(--gris-oscuro);
+  text-align: center;
+}
+.video-guia video { width: 100%; height: auto; border: 2px inset var(--gris-claro); background: #000; }
+.video-guia .chico { font-size: 0.9em; margin: 4px 0 8px; }
