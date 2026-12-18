@@ -67,7 +67,8 @@ h3 { color: var(--marino); font-size: 19px; margin: 18px 0 4px; }
 .letrero:hover .letrero-texto { animation-play-state: paused; }
 @keyframes correr { to { transform: translateX(-100%); } }
 @media (prefers-reduced-motion: reduce) {
-  .letrero-texto { animation: none; padding-left: 8px; white-space: normal; }
+  /* El letrero sigue corriendo (más lento) aunque el sistema tenga las animaciones reducidas; se pausa al pasar el mouse */
+  .letrero-texto { animation-duration: 45s; }
   .nuevo { animation: none !important; }
 }
 
