@@ -129,7 +129,7 @@
         formAv.querySelector("table").hidden = true;
         formAv.querySelector("button").hidden = true;
         msg.className = "av-mensaje centro ok";
-        msg.innerHTML = '<img src="img/gifs/nuevo.svg" alt="" width="60" height="60"><br><b>¡Listo!</b> Te avisamos el 18 de diciembre con la invitación al Discord y el enlace de Zoom.';
+        msg.innerHTML = '<img src="img/gifs/nuevo.svg" alt="" width="60" height="60"><br><b>¡Listo!</b> Te avisamos el 18 de diciembre con la invitación al Discord.';
       }, 600);
     });
   }
