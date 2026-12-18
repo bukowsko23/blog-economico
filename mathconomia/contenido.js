@@ -36,7 +36,7 @@ const SITIO = {
     { id: "m1-s1", modulo: "m1", titulo: "M1 · Sesión 1 · Aritmética, fracciones y porcentajes", fecha: "18 dic", pdf: "material/m1/m1_s1_diapositivas.pdf" },
   ],
   // Subida automática del PDF anotado a Drive: URL /exec de formulario/subir_material_clases.gs
-  subida: { url: "" },
+  subida: { url: "https://script.google.com/macros/s/AKfycbyL2is3aACYzoZr0loJfIKNApAV3RxO49nOM5YwUs5mkfLUzE-3R0tAwK7Y0P62rtLuiA/exec" },
   inicio: "2026-12-18",
   fin: "2027-02-05",
   // Frases del letrero que corre arriba. Agrega o quita las que quieras.
