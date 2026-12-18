@@ -25,6 +25,12 @@ const SITIO = {
     envio: "https://docs.google.com/forms/d/e/1FAIpQLSc3QBxUYPjY173WsLdMsvwZptqLP_bTNcyjn5nRuxApESciag/formResponse",
     campos: { correo: "entry.270129940", whatsapp: "entry.82943462", ciudad: "entry.80925578", ref: "entry.834676730" },
   },
+  // Diagnóstico de entrada (diagnostico.html): se llena con lo que entrega el script formulario/crear_registro_diagnostico.gs
+  diagnostico: {
+    envio: "",                                   // .../formResponse
+    campos: { nombre: "", discord: "", correo: "", puntaje: "", modulos: "", respuestas: "" },
+    umbralDirectoM3: 4,                          // puntos en M1+M2 (de 6) para sugerir empezar en el M3
+  },
   inicio: "2026-12-18",
   fin: "2027-02-05",
   // Frases del letrero que corre arriba. Agrega o quita las que quieras.
