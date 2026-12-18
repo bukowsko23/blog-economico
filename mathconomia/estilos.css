@@ -228,3 +228,5 @@ hr.arcoiris { background-size: 200% 100%; animation: arcoiris 4s linear infinite
 .av-mensaje.error { color: var(--rojo); font-weight: bold; }
 .av-mensaje.ok { color: #006b55; font-size: 18px; }
 @media (prefers-reduced-motion: reduce) { .boton-retro { animation: none; } }
+.avisame .sin-margen { margin-top: 0; }
+a.boton-retro { display: inline-block; text-decoration: none; }
