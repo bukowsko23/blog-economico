@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#fff0f5"/>
+  <rect x="3" y="3" width="194" height="194" fill="none" stroke="#000080" stroke-width="4" stroke-dasharray="8 4"/>
+  <g><text x="150" y="40" font-family="Arial Black,Arial" font-weight="900" font-size="34" fill="#ff2a2a" stroke="#000" stroke-width="1">?!</text><text x="22" y="48" font-family="Arial Black,Arial" font-weight="900" font-size="26" fill="#7b2cff" stroke="#000" stroke-width="1">?</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="0.5s" repeatCount="indefinite"/></g><text x="40" y="150" font-size="18" fill="#000080">∫</text><text x="150" y="150" font-size="18" fill="#000080">x²</text>
+  <g>
+  <g id="gato">
+    <polygon points="62,62 72,30 90,55" fill="#ffb347" stroke="#000" stroke-width="3"/>
+    <polygon points="138,62 128,30 110,55" fill="#ffb347" stroke="#000" stroke-width="3"/>
+    <polygon points="67,58 73,38 84,54" fill="#ff8fb1"/><polygon points="133,58 127,38 116,54" fill="#ff8fb1"/>
+    <ellipse cx="100" cy="95" rx="48" ry="42" fill="#ffb347" stroke="#000" stroke-width="3"/>
+    <path d="M78 62 q4 8 0 14 M100 56 q4 8 0 14 M122 62 q4 8 0 14" stroke="#e07b00" stroke-width="3" fill="none"/>
+    <circle cx="84" cy="86" r="11" fill="#fff" stroke="#000" stroke-width="2"/><circle cx="116" cy="86" r="11" fill="#fff" stroke="#000" stroke-width="2"/><circle cx="84" cy="88" r="4"/><circle cx="116" cy="88" r="4"/><path d="M72 70 l14 4 M128 70 l-14 4" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="96,100 104,100 100,105" fill="#ff5c8a"/>
+    <ellipse cx="100" cy="116" rx="6" ry="8" fill="#900" stroke="#000" stroke-width="2"/>
+    <path d="M58 100 h-22 M58 107 l-20 6 M142 100 h22 M142 107 l20 6" stroke="#000" stroke-width="2"/>
+    <ellipse cx="72" cy="110" rx="7" ry="4" fill="#ff8fb1" opacity=".7"/><ellipse cx="128" cy="110" rx="7" ry="4" fill="#ff8fb1" opacity=".7"/>
+    
+  </g><animateTransform attributeName="transform" type="translate" values="0 0;-3 0;3 0;-3 0;0 0;0 0;0 0" dur="0.9s" repeatCount="indefinite"/></g>
+  <rect x="8" y="158" width="184" height="36" rx="6" fill="#ffc94a" stroke="#000" stroke-width="2"/><text x="100" y="174" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="12.5" fill="#000">¡No te preocupes,</text><text x="100" y="189" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="12.5" fill="#000">te ayudaremos!</text>
+</svg>

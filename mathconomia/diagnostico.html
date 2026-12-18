@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diagnóstico de entrada · Mathconomía</title>
+  <meta name="description" content="Diagnóstico de entrada de Mathconomía: 24 preguntas de M1 a M8 para saber desde dónde partes. Al terminar ves tu puntaje y las respuestas correctas.">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="caja">
+
+  <p class="centro"><a href="index.html"><img src="img/gifs/integral_gira.svg" alt="Volver al inicio de Mathconomía" width="70" height="70"></a></p>
+  <h1>📝 <span class="arcoiris-texto">Diagnóstico de entrada</span></h1>
+  <p class="centro lema"><span data-nombre>Mathconomía</span> · Curso de verano gratuito de Matemáticas para Economía</p>
+
+  <div class="letrero" aria-label="Novedades"><div class="letrero-texto" id="letrero"></div></div>
+  <hr class="arcoiris">
+
+  <p class="menu">[ <a href="index.html">🏠 Inicio</a> | <a href="material.html">📚 Material</a> | <a href="index.html#cronograma">Cronograma</a> | <a data-discord href="#" target="_blank" rel="noopener">Discord</a> | <a href="../">Mi blog</a> ]</p>
+  <div id="contador-curso" hidden></div>
+
+  <div class="cuadro-aviso">
+    <b>Esto NO es un examen:</b> sirve para saber desde dónde partes. Son <b>24 preguntas</b> en 8 secciones (M1 a M8), cada una con nivel <b>básico</b>, <b>intermedio</b> y <b>avanzado</b>. Te toma unos 30 minutos.<br>
+    Si no sabes una respuesta, elige <i>«Aún no lo sé»</i>: es información valiosa, no un error. Al terminar verás tu puntaje, las respuestas correctas y una explicación de cada una.
+  </div>
+
+  <form id="form-diag" class="diag" novalidate>
+    <h2>👤 Tus datos</h2>
+    <table class="tabla form-ficha">
+      <tr><th><label for="dg-nombre">Nombre</label></th><td><input id="dg-nombre" required autocomplete="name" maxlength="80"></td></tr>
+      <tr><th><label for="dg-discord">Usuario de Discord</label></th><td><input id="dg-discord" required maxlength="40" placeholder="como apareces en Economichi"></td></tr>
+      <tr><th><label for="dg-correo">Correo</label></th><td><input id="dg-correo" type="email" required autocomplete="email" maxlength="120"></td></tr>
+    </table>
+
+    <div id="dg-preguntas"></div>
+
+    <p class="centro" id="dg-mensaje" role="status"></p>
+    <p class="centro"><button type="submit" class="boton-retro">✔ TERMINAR Y VER MI RESULTADO</button></p>
+  </form>
+
+  <div id="dg-resultado" hidden></div>
+
+  <hr class="arcoiris">
+  <div class="pie">
+    <p id="contador"></p>
+    <p><small>Última actualización: <span id="actualizado"></span> · Preguntas basadas en Chiang y Wainwright, <i>Métodos fundamentales de economía matemática</i> (4.ª ed.) · Hecho en Bolivia 🇧🇴</small></p>
+    <p><small>[ <a href="#">Subir ↑</a> | <a href="index.html">Volver al inicio</a> | <a data-discord href="#" target="_blank" rel="noopener">Discord</a> ]</small></p>
+  </div>
+
+</div>
+<script src="contenido.js"></script>
+<script src="app.js"></script>
+<script src="diagnostico_preguntas.js"></script>
+<script src="diagnostico.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#eef7ff"/>
+  <rect x="3" y="3" width="194" height="194" fill="none" stroke="#000080" stroke-width="4" stroke-dasharray="8 4"/>
+  <text x="20" y="40" font-size="16" fill="#ffc94a" stroke="#a07000" stroke-width=".5">★<animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0s" repeatCount="indefinite"/></text><text x="170" y="50" font-size="16" fill="#ffc94a" stroke="#a07000" stroke-width=".5">★<animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.5s" repeatCount="indefinite"/></text><text x="30" y="140" font-size="16" fill="#ffc94a" stroke="#a07000" stroke-width=".5">★<animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="1s" repeatCount="indefinite"/></text><text x="165" y="130" font-size="16" fill="#ffc94a" stroke="#a07000" stroke-width=".5">★<animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.3s" repeatCount="indefinite"/></text>
+  <g>
+  <g id="gato">
+    <polygon points="62,62 72,30 90,55" fill="#ffb347" stroke="#000" stroke-width="3"/>
+    <polygon points="138,62 128,30 110,55" fill="#ffb347" stroke="#000" stroke-width="3"/>
+    <polygon points="67,58 73,38 84,54" fill="#ff8fb1"/><polygon points="133,58 127,38 116,54" fill="#ff8fb1"/>
+    <ellipse cx="100" cy="95" rx="48" ry="42" fill="#ffb347" stroke="#000" stroke-width="3"/>
+    <path d="M78 62 q4 8 0 14 M100 56 q4 8 0 14 M122 62 q4 8 0 14" stroke="#e07b00" stroke-width="3" fill="none"/>
+    <circle cx="84" cy="88" r="6"/><circle cx="116" cy="88" r="6"/><circle cx="86" cy="86" r="2" fill="#fff"/><circle cx="118" cy="86" r="2" fill="#fff"/>
+    <polygon points="96,100 104,100 100,105" fill="#ff5c8a"/>
+    <path d="M90 112 q10 8 20 0" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M58 100 h-22 M58 107 l-20 6 M142 100 h22 M142 107 l20 6" stroke="#000" stroke-width="2"/>
+    <ellipse cx="72" cy="110" rx="7" ry="4" fill="#ff8fb1" opacity=".7"/><ellipse cx="128" cy="110" rx="7" ry="4" fill="#ff8fb1" opacity=".7"/>
+    <g transform="translate(100 140)"><g><path d="M0 12 C-22 -4 -14 -22 0 -10 C14 -22 22 -4 0 12 z" fill="#ff2a5a" stroke="#000" stroke-width="2"/><animateTransform attributeName="transform" type="scale" values="1;1.25;1" dur="0.9s" repeatCount="indefinite"/></g></g><path d="M62 125 q20 20 30 12 M138 125 q-20 20 -30 12" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g><animateTransform attributeName="transform" type="rotate" values="-4 100 100;4 100 100;-4 100 100" dur="1.8s" repeatCount="indefinite"/></g>
+  <text x="100" y="185" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="19" fill="#000080">¡Sigue así, vas bien!</text>
+</svg>

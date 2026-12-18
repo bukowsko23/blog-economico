@@ -230,3 +230,19 @@ hr.arcoiris { background-size: 200% 100%; animation: arcoiris 4s linear infinite
 @media (prefers-reduced-motion: reduce) { .boton-retro { animation: none; } }
 .avisame .sin-margen { margin-top: 0; }
 a.boton-retro { display: inline-block; text-decoration: none; }
+
+/* Diagnóstico de entrada */
+.diag-seccion { border: 3px ridge var(--gris); margin: 18px 0; padding: 8px 14px 12px; background: #fbfbff; }
+.diag-seccion legend { font: bold 19px Arial, Helvetica, sans-serif; color: var(--marino); padding: 0 6px; }
+.diag-pregunta { border-top: 1px dashed var(--gris-oscuro); padding: 6px 0; }
+.diag-pregunta p { margin: 6px 0; }
+.diag-op { display: block; padding: 3px 6px; cursor: pointer; }
+.diag-op:hover { background: #fff6d6; }
+.nivel { font: bold 12px Arial, sans-serif; padding: 1px 6px; border: 2px outset #ddd; }
+.nivel-0 { background: #c8f7c5; } .nivel-1 { background: var(--ambar); } .nivel-2 { background: #ffb3b3; }
+.diag-barra { display: inline-block; width: 100%; min-width: 120px; height: 16px; border: 2px inset #ccc; background: #fff; }
+.diag-barra i { display: block; height: 100%; background: var(--verde); }
+.diag-resumen td:nth-child(2) { width: 70%; }
+.diag-detalle { list-style: none; padding-left: 0; }
+.diag-detalle li { margin: 8px 0; padding: 6px 8px; border-left: 5px solid var(--verde); background: #f0fffb; }
+.diag-detalle li.mal { border-left-color: var(--rojo); background: #fff2f2; }
