@@ -42,9 +42,9 @@ const SITIO = {
   // Frases del letrero que corre arriba. Agrega o quita las que quieras.
   novedades: [
     "¡¡NUEVO!! El curso es 100 % gratuito",
-    "¡¡HOY EMPEZAMOS!! Viernes 18 de diciembre: diagnóstico y primera sesión por Zoom",
+    "¡¡HOY EMPEZAMOS!! Viernes 18 de diciembre: diagnóstico y primera clase en vivo por Discord",
     "El Discord ya está abierto: únete a Economichi y marca Mathconomía",
-    "La hora y el enlace del Zoom se publican en #anuncios del Discord",
+    "Clases del M1 en el canal de voz 🎥 Clase en vivo del Discord · la hora sale en #anuncios",
     "Sala de estudio en Discord abierta todos los días, de lunes a viernes",
     "Banco de ejercicios nuevo cada viernes",
   ],
@@ -55,7 +55,7 @@ const FASES = [
     id: "nivelacion",
     nombre: "Fase 1 · Nivelación",
     fechas: "18 – 31 de diciembre",
-    descripcion: "Repaso de fundamentos, sin actividad el 25 de diciembre. El M1 incluye capacitación en vivo por Zoom. Si apruebas el diagnóstico puedes empezar directamente en el Módulo 3.",
+    descripcion: "Repaso de fundamentos, sin actividad el 25 de diciembre. El M1 incluye clases en vivo por Discord (grabadas). Si apruebas el diagnóstico puedes empezar directamente en el Módulo 3.",
   },
   {
     id: "intensiva",
@@ -69,7 +69,7 @@ const MODULOS = [
   {
     id: "diagnostico", fase: "nivelacion", codigo: "D", titulo: "Diagnóstico y bienvenida",
     fechas: "vie 18 dic", desde: "2026-12-18", hasta: "2026-12-18", horas: 1,
-    contenidos: "Evaluación de entrada en línea, bienvenida en Discord y primera sesión por Zoom.",
+    contenidos: "Evaluación de entrada en línea, bienvenida en Discord y primera clase en vivo por Discord.",
     aplicacion: "Identificar tu punto de partida.",
     chiang: "—", caf: "Crear tu cuenta y matricularte en Mat. I",
     material: [],
@@ -77,8 +77,8 @@ const MODULOS = [
   {
     id: "m1", fase: "nivelacion", codigo: "M1", titulo: "Fundamentos",
     fechas: "18 – 24 dic", desde: "2026-12-18", hasta: "2026-12-24", horas: 7,
-    contenidos: "Capacitación en vivo por Zoom, 1 h diaria (18, 21, 22, 23 y 24 de diciembre). Aritmética, fracciones, porcentajes, potencias y exponentes, radicales, álgebra, factorización, ecuaciones, inecuaciones y sistemas.",
-    aplicacion: "Interés simple y compuesto, tasas de crecimiento, punto de equilibrio.",
+    contenidos: "Clases en vivo por Discord (canal de voz «🎥 Clase en vivo», grabadas), 1 h diaria (18, 21, 22, 23 y 24 de diciembre). Aritmética, fracciones, porcentajes, potencias y exponentes, radicales, álgebra, factorización, ecuaciones, inecuaciones y sistemas.",
+    aplicacion: "Repaso general de matemáticas (sin aplicaciones económicas).",
     chiang: "Cap. 1–2", caf: "Prerrequisito (no forma parte de CAF)",
     material: [],
   },
