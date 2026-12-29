@@ -89,7 +89,7 @@
   if ($("#aviso-construccion") && MODULOS.some((m) => m.material.length)) $("#aviso-construccion").hidden = true;
 
   // Cuadro de aviso y contador del pie
-  const actual = MODULOS.filter((m) => m.codigo !== "D").find((m) => estado(m) === "actual");
+  const actual = MODULOS.filter((m) => m.codigo !== "D" && !m.optativo).find((m) => estado(m) === "actual");
   const aviso = $("#contador-curso");
   let contador;
   if (hoy < SITIO.inicio) {

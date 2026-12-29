@@ -1,6 +1,6 @@
 # Mathconomía · Matemáticas para Economía
 
-Sitio del curso de verano (18 dic 2026 – 5 feb 2027, de lunes a viernes). Es una página estática: no necesita instalar nada y se publica con GitHub Pages.
+Sitio del curso de verano (4 ene – 5 feb 2027, de lunes a viernes). Es una página estática: no necesita instalar nada y se publica con GitHub Pages.
 
 ## Cómo subir material
 
@@ -40,3 +40,9 @@ Arriba de `contenido.js` está el bloque `SITIO`:
 | `img/icono.svg` | Icono de Mathconomía (la integral) |
 | `img/fondo.svg` | Papel tapiz de integrales |
 | `material/` | Carpetas de respaldo por módulo (el material principal está en Drive) |
+
+## Centro de práctica (`practica.html`)
+
+- `contenido.js` → `GUIAS`: la guía de cada día (fecha, título, pasos y temas). El reto del día usa esos temas; sin guía para hoy, usa los dos últimos módulos con ejercicios.
+- `ejercicios.js`: los generadores (15 temas de M1 a M3, 3 niveles cada uno) y los casos del detective. Para sumar un módulo, agrega sus temas ahí y pon `practica: ["M5"]` en ese módulo de `contenido.js`.
+- El avance del estudiante vive en su navegador (`localStorage`); no se envía nada.
