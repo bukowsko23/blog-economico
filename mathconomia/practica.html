@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Centro de práctica · Mathconomía</title>
+  <meta name="description" content="Centro de práctica gratuito de Mathconomía: reto diario de 10 minutos, ejercicios infinitos con pistas y solución paso a paso, laboratorios interactivos y banco de ejercicios para imprimir.">
+  <link rel="canonical" href="https://bukowsko23.github.io/blog-economico/mathconomia/practica.html">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="caja">
+
+  <div class="no-imprimir">
+  <p class="centro"><a href="index.html"><img src="img/gifs/integral_gira.svg" alt="Volver al inicio de Mathconomía" width="70" height="70"></a></p>
+  <h1>🕹️ <span class="arcoiris-texto">Centro de práctica</span></h1>
+  <p class="centro lema">Aquí no se mira: se juega, se falla y se aprende.</p>
+  <div class="letrero" aria-label="Novedades"><div class="letrero-texto" id="letrero"></div></div>
+  <hr class="arcoiris">
+  <p class="menu">[ <a href="index.html">🏠 Inicio</a> | <a href="#guia">🗺️ Guía del día</a> | <a href="#reto">⚡ Reto del día</a> | <a href="#gimnasio">🏋️ Gimnasio</a> | <a href="#laboratorio">🔬 Laboratorio</a> | <a href="#detective">🔍 Detective</a> | <a href="#banco">🖨️ Banco</a> | <a href="material.html">📚 Material</a> | <a data-discord href="#" target="_blank" rel="noopener">Discord</a> ]</p>
+  <div id="contador-curso" hidden></div>
+
+  <h2 id="guia">🗺️ Guía del día</h2>
+  <div id="guia-caja"></div>
+
+  <h2 id="reto">⚡ Reto del día</h2>
+  <p>Cinco preguntas, unos diez minutos. Son las mismas para todos, así que puedes comparar tu resultado en el Discord.</p>
+  <div class="diag-seccion" id="reto-caja"></div>
+
+  <h2 id="gimnasio">🏋️ Gimnasio de ejercicios</h2>
+  <p>Elige un tema y un nivel. Los ejercicios no se acaban, y cada uno tiene pista y solución paso a paso.</p>
+  <div class="diag-seccion">
+    <p class="pr-filtros">
+      <label>Tema <select id="gm-tema"></select></label>
+      <label>Nivel <select id="gm-nivel"><option value="0">🟢 Básico</option><option value="1">🟡 Intermedio</option><option value="2">🔴 Avanzado</option></select></label>
+    </p>
+    <div id="gm-caja"></div>
+    <p class="chico" id="gm-marcador" role="status"></p>
+  </div>
+  <div class="tabla-envoltura"><table class="tabla" id="gm-progreso"></table></div>
+  <p class="chico gris">Con 3 aciertos en un nivel ganas su medalla. Tu avance se guarda solo en este navegador; no se envía a nadie.</p>
+
+  <h2 id="laboratorio">🔬 Laboratorio</h2>
+  <p>Mueve las cosas y mira qué pasa. Cada laboratorio tiene una misión.</p>
+  <div class="diag-seccion" id="lab-balanza"></div>
+  <div class="diag-seccion" id="lab-fracciones"></div>
+  <div class="diag-seccion" id="lab-recta"></div>
+  <div class="diag-seccion" id="lab-parabola"></div>
+
+  <h2 id="detective">🔍 Detective de errores</h2>
+  <p>Alguien resolvió esto y se equivocó en un paso. Tócalo.</p>
+  <div class="diag-seccion" id="det-caja"></div>
+  </div>
+
+  <h2 id="banco">🖨️ Banco de ejercicios</h2>
+  <div class="no-imprimir">
+    <p>Una hoja de 15 ejercicios para resolver con lápiz, con las respuestas al final. Imprímela o guárdala como PDF.</p>
+    <p class="pr-filtros">
+      <label>Módulo <select id="bc-modulo"></select></label>
+      <label>Hoja n.º <input id="bc-hoja" type="number" min="1" max="99" value="1"></label>
+      <button type="button" class="pr-boton" id="bc-imprimir">🖨️ Imprimir o guardar PDF</button>
+    </p>
+  </div>
+  <div class="diag-seccion" id="bc-caja"></div>
+
+  <div class="no-imprimir">
+  <hr class="arcoiris">
+  <div class="pie">
+    <p id="contador"></p>
+    <p><small>Última actualización: <span id="actualizado"></span> · <span data-nombre>Mathconomía</span> (<span data-corto>MathEco</span>) · Hecho en Bolivia 🇧🇴</small></p>
+    <p><small>[ <a href="#">Subir ↑</a> | <a href="index.html">Volver al inicio</a> | <a data-discord href="#" target="_blank" rel="noopener">Discord</a> ]</small></p>
+  </div>
+  </div>
+
+</div>
+<script src="contenido.js"></script>
+<script src="app.js"></script>
+<script src="ejercicios.js"></script>
+<script src="practica.js"></script>
+</body>
+</html>

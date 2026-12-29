@@ -57,8 +57,8 @@
     const umbral = cfg.umbralDirectoM3 || 4;
     const base = porModulo.M1 + porModulo.M2;
     const ruta = base >= umbral
-      ? `Dominas bien los fundamentos (M1 y M2: ${base}/6). Puedes avanzar a tu ritmo y, si quieres, unirte directo desde el <b>M3</b> el 4 de enero.`
-      : `Te conviene la <b>fase de nivelación</b> (M1 y M2: ${base}/6). ¡Para eso está! Empieza con las clases en vivo del M1.`;
+      ? `Dominas bien los fundamentos (M1 y M2: ${base}/6). Puedes avanzar a tu ritmo y, si quieres, unirte directo desde el <b>M3</b> el 11 de enero.`
+      : `Te conviene la <b>semana de bases</b>, del 4 al 8 de enero (M1 y M2: ${base}/6). ¡Para eso está! Empieza hoy en el <a href="practica.html">Centro de práctica</a>.`;
     const barras = DIAGNOSTICO.map((s) => `<tr><td><b>${s.id}</b></td><td><span class="diag-barra"><i style="width:${(porModulo[s.id] / s.preguntas.length) * 100}%"></i></span></td><td>${porModulo[s.id]}/${s.preguntas.length}</td></tr>`).join("");
 
     const pct = total / 24;
